@@ -1,0 +1,61 @@
+[project]
+name = "grammers-patch"
+group = "org.vibevm.tools"
+version = "0.1.0"
+epoch = 1
+process = "vibesdd"
+process_mode = "vibesdd"
+authors = ["Oleg Chirukhin"]
+# Same licence as the upstream grammers crates, so that every hunk of the
+# patch set can go upstream unchanged (DEC-001 of the messenger backend).
+license = "MIT OR Apache-2.0"
+format = "normal"
+spec_format = "xml"
+
+[requires.packages]
+"flow:org.vibevm.sdd/bounded" = "=1.0.16"
+"flow:org.vibevm.sdd/vibesdd" = "=1.0.16"
+"stack:org.vibevm.ai-native/rust-ai-native" = "^1.0.16"
+"stack:org.vibevm.ai-native/typescript-ai-native" = "^1.0.16"
+
+[requires.packages."flow:org.vibevm.sdd/quickplan"]
+version = "=1.0.16"
+link = "static-transitive"
+
+# Commit discipline and the rest of the redbook family, without the WAL
+# continuity packages: continuity is quickplan's job here.
+[requires.packages."org.vibevm.world/redbook"]
+version = "^1.0.16"
+link = "static-transitive"
+exclude = [
+  "org.vibevm.world/wal",
+  "org.vibevm.world/wal-specspaces",
+]
+
+[visibility]
+ignore-concept-warnings = ["WAL"]
+
+# codkit:begin standards
+# Managed by `codkit standards load`; do not edit inside this block.
+[requires.packages."org.vibevm.codkit/standards"]
+version = "=1.0.0"
+link = "static"
+[requires.packages."org.vibevm.codkit/agent-skills"]
+version = "=1.0.0"
+link = "static"
+# codkit:end standards
+
+# The codkit packages are delivered into this repository by
+# `codkit standards load`; this local registry is how vibe finds them.
+[[registry]]
+name = "codkit-delivered"
+url = "vibevm/vibepacks"
+
+[[registry]]
+name = "vibespecs"
+url = "https://github.com/vibespecs"
+
+[[registry]]
+name = "vibespecs-gitverse"
+url = "https://gitverse.ru/vibespecs"
+naming = "name"

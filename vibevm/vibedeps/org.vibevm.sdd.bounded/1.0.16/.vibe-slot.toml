@@ -1,0 +1,143 @@
+schema = 1
+source_hash = "sha256:52c964479525f7039ae386dc6df9e70cd75c07ceda17d3bfe53f978ace049f25"
+spec_format = "xml"
+converter_recipe = "specdoc/5"
+derived_hash = "sha256:d1e7aa893e2f1dc01f39ea9c622435cb270de8872b0897cec3bab8f511d84c00"
+
+[[file]]
+path = "LICENSE.md"
+sha256 = "c0e2a0382616f6ad368f3d15845916310a4a3113802df74a759d41b9d914e1be"
+disposition = "copied"
+source = "LICENSE.md"
+
+[[file]]
+path = "README.xml"
+sha256 = "f43b5aa2b1fc1687f74055d73d1c40c8057054ebc43051738d85b2b75c6d33ac"
+disposition = "converted"
+source = "README.md"
+
+[[file]]
+path = "rules/decomposing.md"
+sha256 = "b671313f4e7e184867b3505ba7c1feebe70e37263aec3f2f6a4ca44fb20a19cd"
+disposition = "copied"
+source = "rules/decomposing.md"
+
+[[file]]
+path = "rules/do-big.md"
+sha256 = "a8022a5538b9f73325510e2bfa399ac38a24a00b6753f59098e44c76a5d7d431"
+disposition = "copied"
+source = "rules/do-big.md"
+
+[[file]]
+path = "rules/do-big.templates.md"
+sha256 = "0bb7822f968a9fb8db5167364bace82f8740ae954acde5b52590c2985cf69026"
+disposition = "copied"
+source = "rules/do-big.templates.md"
+
+[[file]]
+path = "rules/do-group.md"
+sha256 = "8a09913c336c86046ed1830164dfd973b86b1cfd01aef0e95c93dcc7ffc346df"
+disposition = "copied"
+source = "rules/do-group.md"
+
+[[file]]
+path = "rules/do-group.templates.md"
+sha256 = "265569a551ccb24a2d310b5c2038f6d8ddd4a1ad324054be48bd237520c17568"
+disposition = "copied"
+source = "rules/do-group.templates.md"
+
+[[file]]
+path = "rules/lead-bounded.md"
+sha256 = "ca1269a9a5dc35b507681e8b2105bc5f1f845ac7892a0a603a69d284bfc0c11a"
+disposition = "copied"
+source = "rules/lead-bounded.md"
+
+[[file]]
+path = "rules/local.template.md"
+sha256 = "682bd3446a60474ff3ad131378dc9a2fe6be2645482069bc83cc7fb0fc52e7bf"
+disposition = "copied"
+source = "rules/local.template.md"
+
+[[file]]
+path = "rules/neon-audit.md"
+sha256 = "b0cc04841dee058029636420141ce3a4e0fec166abbf0190731ad82d66a14120"
+disposition = "copied"
+source = "rules/neon-audit.md"
+
+[[file]]
+path = "rules/neon-decompose.md"
+sha256 = "bb7b3f064575b22cc37ada358fc430e24efa88a5e464eb5a6d0c022596eb7645"
+disposition = "copied"
+source = "rules/neon-decompose.md"
+
+[[file]]
+path = "rules/packet.template.md"
+sha256 = "81c7b5a385b7cb7285c3da98110b7861866ebcea8a2a49d2645f0699f2ebd745"
+disposition = "copied"
+source = "rules/packet.template.md"
+
+[[file]]
+path = "rules/project.template.md"
+sha256 = "5aa2b9f6c72988d6a353278f8ec791ec30a6a97fd0d3382e6b25b81802534c44"
+disposition = "copied"
+source = "rules/project.template.md"
+
+[[file]]
+path = "rules/protocol.md"
+sha256 = "324dc0f597b6fa0cdad0cd859d42e912171f8e2e3741f87ffe0eeb768fd178b8"
+disposition = "copied"
+source = "rules/protocol.md"
+
+[[file]]
+path = "rules/routing/DRIVER-CONTRACT.md"
+sha256 = "0043e38414916e4fe4095f610a23fb67f74edd261bd70b1457fb402ac9552364"
+disposition = "copied"
+source = "rules/routing/DRIVER-CONTRACT.md"
+
+[[file]]
+path = "rules/routing/orca.md"
+sha256 = "f1daec4541f77827d0c6bbb4b58e3836287e681b69bc536435e119f63f41afba"
+disposition = "copied"
+source = "rules/routing/orca.md"
+
+[[file]]
+path = "rules/routing/subagents.md"
+sha256 = "008b19d909c0b7f6b46b96238c394c12c0e3edc912aa111f2382d6cd55655670"
+disposition = "copied"
+source = "rules/routing/subagents.md"
+
+[[file]]
+path = "rules/runs.md"
+sha256 = "6302d961912b249760df9bca6ea6aaf6e659a21e55a2c6173bd74b337cf95aa5"
+disposition = "copied"
+source = "rules/runs.md"
+
+[[file]]
+path = "rules/with-quickplan.md"
+sha256 = "b51c891cf33ff557c104b6358aee5471327274e07207bece46c089b676e11af9"
+disposition = "copied"
+source = "rules/with-quickplan.md"
+
+[[file]]
+path = "rules/worker.md"
+sha256 = "155970c6b878debbafb06baf87a7ecfb29e19de5bd8c2cae335a4fbe099c1264"
+disposition = "copied"
+source = "rules/worker.md"
+
+[[file]]
+path = "vibe.toml"
+sha256 = "7051001d76ef24f9bb1e822e73c04c1304d064bd3f7c7c0d3aa68372e137751a"
+disposition = "copied"
+source = "vibe.toml"
+
+[[file]]
+path = "vibevm/vibespecs/boot/13-flow-bounded.xml"
+sha256 = "3a340542cf38894043abf16e5fadddf8ea4c2416358fca2e789d48a3616dae40"
+disposition = "copied"
+source = "vibevm/vibespecs/boot/13-flow-bounded.xml"
+
+[[file]]
+path = "vibevm/vibespecs/boot/13a-planning-extension.xml"
+sha256 = "2ae320c0b1c52ffbff6d89784c3f39fba720ca9a1d4460898576bbc6bd14d07c"
+disposition = "copied"
+source = "vibevm/vibespecs/boot/13a-planning-extension.xml"

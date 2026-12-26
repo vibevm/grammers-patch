@@ -1,0 +1,21 @@
+{
+  "schemaVersion": 1,
+  "repositories": {
+    "grammers-patch": {
+      "localDir": ".",
+      "defaultBranch": "main",
+      "remotes": {
+        "github": "git@github.com:vibevm/grammers-patch.git",
+        "gitverse": "git@gitverse.ru:vibevm/grammers-patch.git"
+      }
+    },
+    "grammers": {
+      "localDir": "../grammers",
+      "defaultBranch": "codkit/applied/v0.12.0",
+      "remotes": {
+        "github": "git@github.com:vibevm/grammers.git",
+        "gitverse": "git@gitverse.ru:vibevm/grammers.git"
+      }
+    }
+  }
+}

@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<spec xmlns="https://vibevm.org/spec/1">
+  <title>Review an intervention against the standard</title>
+  <p>Use this skill to review one or more interventions — a pull request, a phase report, an inventory diff — of a patch set maintained by codkit. The output is a table of conformance checks with evidence; the skill does not approve, merge or edit.</p>
+  <section title="Procedure">
+    <list ordered="true">
+      <item>Run `codkit --json verify` and `codkit inventory --md` in the patch set; keep both outputs as evidence.</item>
+      <item>Open the conformance section of the installed standard: `vibevm/vibepacks/org.vibevm.codkit/standards/v*/vibevm/vibespecs/flows/standards/minimal-intervention.xml`, the checks whose anchors begin with `CONF-`. Read them from the installed copy, not from memory: editions change.</item>
+      <item>For every intervention under review and every `CONF-` check, decide `done`, `not done` or `not applicable`, and name the evidence: the inventory line, the `reason` text, the verify output, the specification anchor, the test name, the lint or hygiene run. Evidence is a command output or a file location, never an assurance.</item>
+      <item>For every check marked `not done`, name the smallest change that would make it `done`, and whether it is a change of the artifact, of the specification or of a test.</item>
+      <item>Where the change adds a patch, confirm the graft budget and the own path in the marker block from the patch artifact itself, and confirm the entry in the seam map of the current pin. The seam the row names is looked up in the catalogue of this patch set's project type — `vibevm/vibepacks/org.vibevm.codkit/seams-&lt;type&gt;/v*/vibevm/vibespecs/flows/standards/seam-catalogue.xml`, where `&lt;type&gt;` is `codkit.type` of `codkit --json where` — not in the standard, which carries norms only.</item>
+      <item>Where the change adds a feature folder, confirm the flag declaration through the delivered runtime, or the decision record that says why there is none.</item>
+      <item>Where the change adds or changes an own extension of the patch set, take the evidence for `CONF-OWN-EXTENSION-PASSES-THE-FULL-LINT` from a full-repository lint and hygiene run of the fork (or from the tool's build profile, which runs both), never from the lint of the own directory: that run does not look at the extension folder of the family at all. A type that declares no `own-extensions` capability has no such check to make.</item>
+      <item>Write the review: the table `intervention × check → verdict, evidence`, the list of `not done` with the smallest fix, and the numbered rules of the owning specification that the tests cite (or the rules no test cites).</item>
+    </list>
+  </section>
+  <section title="What this skill does not do">
+    <p>It does not approve, does not edit, does not weaken a check to make a table green, and does not review code style that upstream's lint already owns.</p>
+  </section>
+</spec>

@@ -1,0 +1,77 @@
+schema = 1
+source_hash = "sha256:f936c45dff49090f845227045182cbc674577e38bf695af4311d07de6ac5e6ba"
+spec_format = "xml"
+converter_recipe = "specdoc/5"
+derived_hash = "sha256:9d20ac7e933a7725738e7cc713eef6175e989d387ee2b2da6af85a07d979a863"
+
+[[file]]
+path = "LICENSE"
+sha256 = "0b52ee3849d66c39acd3ff7fe0d4c56d5ccbc08f22ef5aa049c101dba7403f29"
+disposition = "copied"
+source = "LICENSE"
+
+[[file]]
+path = "LICENSES/UPL-1.0.txt"
+sha256 = "2f81e75033a0c872ab9725b36081e363f0c9e6c45585c35930edb66043fdc576"
+disposition = "copied"
+source = "LICENSES/UPL-1.0.txt"
+
+[[file]]
+path = "README.xml"
+sha256 = "ea5225a1bed05cce70aebf02a7bf8c56bfcdd7339783650d4f55c84b1fed3a77"
+disposition = "converted"
+source = "README.md"
+
+[[file]]
+path = "REUSE.toml"
+sha256 = "bb8f60eb8b2e98ff4f3397ebf75fcb53d5c96f85bfc50c479cf87cc4058429d3"
+disposition = "copied"
+source = "REUSE.toml"
+
+[[file]]
+path = "vibe.toml"
+sha256 = "15412d1e9092321d17f8a2151b37dd81f86bff437b177aee54eda9e4a0a53cba"
+disposition = "copied"
+source = "vibe.toml"
+
+[[file]]
+path = "vibevm/vibespecs/boot/76-flow-codkit-agent-skills.xml"
+sha256 = "0194fb1af247d1d7a61cd3bf7a41bcc5353e8d56e5f93c29bd3085337ad07432"
+disposition = "copied"
+source = "vibevm/vibespecs/boot/76-flow-codkit-agent-skills.xml"
+
+[[file]]
+path = "vibevm/vibespecs/skills/ck-intervene/SKILL.xml"
+sha256 = "6744c1361f2ca8f7cccb7c7911f653224dbea9b76e031d1bf4c1e1a8e1389ec6"
+disposition = "converted"
+source = "vibevm/vibespecs/skills/ck-intervene/SKILL.md"
+
+[[file]]
+path = "vibevm/vibespecs/skills/ck-orient/SKILL.xml"
+sha256 = "4238918c559abd82e27fe9eb1e1344db69368238223adec919649ee5d7bd41e1"
+disposition = "converted"
+source = "vibevm/vibespecs/skills/ck-orient/SKILL.md"
+
+[[file]]
+path = "vibevm/vibespecs/skills/ck-resolve/SKILL.xml"
+sha256 = "d840a02574456ca4ab91b888830a793cc71c6e772e40805d8e41a92de16e5ce7"
+disposition = "converted"
+source = "vibevm/vibespecs/skills/ck-resolve/SKILL.md"
+
+[[file]]
+path = "vibevm/vibespecs/skills/ck-resolve/agents/openai.yaml"
+sha256 = "f1ce502afb98ed212a0a330680b271157ce8fcd2f2a4203185a64d5a232bad36"
+disposition = "copied"
+source = "vibevm/vibespecs/skills/ck-resolve/agents/openai.yaml"
+
+[[file]]
+path = "vibevm/vibespecs/skills/ck-resolve/scripts/append-journal.mjs"
+sha256 = "abd2f9549bd3c67218a13b5270aea9195185f6259bb26c29304078dc3461f6f0"
+disposition = "copied"
+source = "vibevm/vibespecs/skills/ck-resolve/scripts/append-journal.mjs"
+
+[[file]]
+path = "vibevm/vibespecs/skills/ck-review-intervention/SKILL.xml"
+sha256 = "88721da186e0fe054931dbb709f4c4fc09e45c7616904026e7ee8fe94b2c8b41"
+disposition = "converted"
+source = "vibevm/vibespecs/skills/ck-review-intervention/SKILL.md"

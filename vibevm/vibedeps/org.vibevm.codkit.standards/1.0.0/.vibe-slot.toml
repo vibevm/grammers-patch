@@ -1,0 +1,113 @@
+schema = 1
+source_hash = "sha256:9fe494c92967bb00c7c737d7c4789537ba37aab2d0704157350a013b778ed6f2"
+spec_format = "xml"
+converter_recipe = "specdoc/5"
+derived_hash = "sha256:9fe494c92967bb00c7c737d7c4789537ba37aab2d0704157350a013b778ed6f2"
+
+[[file]]
+path = "LICENSE"
+sha256 = "0b52ee3849d66c39acd3ff7fe0d4c56d5ccbc08f22ef5aa049c101dba7403f29"
+disposition = "copied"
+source = "LICENSE"
+
+[[file]]
+path = "LICENSES/MIT.txt"
+sha256 = "b05785f9f18e6716bab63424b11454513b9943a222595b70411009202fc592b5"
+disposition = "copied"
+source = "LICENSES/MIT.txt"
+
+[[file]]
+path = "LICENSES/UPL-1.0.txt"
+sha256 = "2f81e75033a0c872ab9725b36081e363f0c9e6c45585c35930edb66043fdc576"
+disposition = "copied"
+source = "LICENSES/UPL-1.0.txt"
+
+[[file]]
+path = "README.md"
+sha256 = "7c50e59b3450e7f33eb1b39cce13985eca490d5682fbb5d9e894ebc39bb5584f"
+disposition = "copied"
+source = "README.md"
+
+[[file]]
+path = "REUSE.toml"
+sha256 = "2de31081c6628ff169125d907b984a3d012f078470b78347f31449e8367de78b"
+disposition = "copied"
+source = "REUSE.toml"
+
+[[file]]
+path = "THIRD-PARTY-NOTICES.md"
+sha256 = "b3820bbf0206a8cce5043c38699c8bc9793e7ed08ab1cb234763d348d6c57834"
+disposition = "copied"
+source = "THIRD-PARTY-NOTICES.md"
+
+[[file]]
+path = "assets/codkit-128.png"
+sha256 = "668bef6c28ce92342cff922372d5185ff2165b9efb35036f086e6d762fd2fb4d"
+disposition = "copied"
+source = "assets/codkit-128.png"
+
+[[file]]
+path = "assets/codkit-128.png.license"
+sha256 = "9d841652365915a6c8c22b612c0e9ab01778aa0039fb96ad6efcc4ec591a2bca"
+disposition = "copied"
+source = "assets/codkit-128.png.license"
+
+[[file]]
+path = "assets/codkit-mark.svg"
+sha256 = "d2118a56a9ad1d23ec2658b2edb7a759ca6a23aa4ed440253de1b2490eecbd2b"
+disposition = "copied"
+source = "assets/codkit-mark.svg"
+
+[[file]]
+path = "assets/codkit.png"
+sha256 = "8990e15afc5ca5ae353f365be17138c7d7560ac5c08fc3d97d442fdb6878cae4"
+disposition = "copied"
+source = "assets/codkit.png"
+
+[[file]]
+path = "assets/codkit.png.license"
+sha256 = "9d841652365915a6c8c22b612c0e9ab01778aa0039fb96ad6efcc4ec591a2bca"
+disposition = "copied"
+source = "assets/codkit.png.license"
+
+[[file]]
+path = "assets/codkit.svg"
+sha256 = "80e1120ffe4d0748bf9c440a67c48ed31c7d22665e0b062404502e1268545d49"
+disposition = "copied"
+source = "assets/codkit.svg"
+
+[[file]]
+path = "assets/third-party/feather/package.svg"
+sha256 = "d6fef5e22b890eb614ebbe336491012f726f34e78ca3a90a436c238d1ac104e0"
+disposition = "copied"
+source = "assets/third-party/feather/package.svg"
+
+[[file]]
+path = "assets/third-party/feather/package.svg.license"
+sha256 = "3714df7857f562039c5441be4c863a0afdcd1781d227fe34614cd1f5bdcdea36"
+disposition = "copied"
+source = "assets/third-party/feather/package.svg.license"
+
+[[file]]
+path = "vibe.toml"
+sha256 = "d9be358bf72411a38a120ef6ce214698c1faaeeacdfd777d492bfd8fc97759a5"
+disposition = "copied"
+source = "vibe.toml"
+
+[[file]]
+path = "vibevm/vibespecs/boot/75-flow-codkit-standards.xml"
+sha256 = "8f3b0b8f6e80a0924ba6fdfda2d266febe706d224d6e2782cd2b4708009b6f3a"
+disposition = "copied"
+source = "vibevm/vibespecs/boot/75-flow-codkit-standards.xml"
+
+[[file]]
+path = "vibevm/vibespecs/flows/standards/STANDARDS-PROTOCOL.xml"
+sha256 = "4e7c5550246108bbfaec315f04f3ba728699e0eb05daa1bdc6aaba5e15010ba2"
+disposition = "copied"
+source = "vibevm/vibespecs/flows/standards/STANDARDS-PROTOCOL.xml"
+
+[[file]]
+path = "vibevm/vibespecs/flows/standards/minimal-intervention.xml"
+sha256 = "c7da1109b2e73d122f8d77ae3a53a37c37d77efa525acfe4cabec84001d8e0b7"
+disposition = "copied"
+source = "vibevm/vibespecs/flows/standards/minimal-intervention.xml"

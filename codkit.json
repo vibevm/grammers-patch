@@ -1,0 +1,25 @@
+{
+  "codkitConfig": 4,
+  "pin": {
+    "tag": "v0.12.0",
+    "sha": "e61cf8585e1e9969ab81eda9fb4725a1500e2d86",
+    "date": "2026-11-08"
+  },
+  "upstreamAnchorCommit": "e61cf8585e1e9969ab81eda9fb4725a1500e2d86",
+  "type": "generic",
+  "typeConfig": {
+    "ownRoot": "vibevm-own",
+    "commands": {
+      "lint": ["cargo fmt --all -- --check"],
+      "test": { "command": "cargo test --offline -p grammers-crypto -p grammers-mtproto -p grammers-mtsender" }
+    },
+    "cleanupWhitelist": ["target"],
+    "identity": { "manifest": { "path": "grammers-mtproto/Cargo.toml" } }
+  },
+  "discipline": "minimal-intervention@1",
+  "generatedBranchPrefix": "codkit/applied/",
+  "cycleBranchPrefix": "codkit/cycle/",
+  "releaseRefPrefix": "grammers/release/",
+  "publishRemoteUrl": null,
+  "buildWatchFile": null
+}
