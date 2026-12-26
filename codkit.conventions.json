@@ -1,0 +1,16 @@
+{
+  "codkitConventionsExtension": 1,
+  "subsystems": [
+    "rsa"
+  ],
+  "markerComment": {
+    ".rs": {
+      "open": "// codkit:",
+      "close": ""
+    },
+    ".toml": {
+      "open": "# codkit:",
+      "close": ""
+    }
+  }
+}
