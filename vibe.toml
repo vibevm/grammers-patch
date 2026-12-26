@@ -6,8 +6,7 @@ epoch = 1
 process = "vibesdd"
 process_mode = "vibesdd"
 authors = ["Oleg Chirukhin"]
-# Same licence as the upstream grammers crates, so that every hunk of the
-# patch set can go upstream unchanged (DEC-001 of the messenger backend).
+# Same licence as the upstream grammers crates. Our changes never go upstream.
 license = "MIT OR Apache-2.0"
 format = "normal"
 spec_format = "xml"

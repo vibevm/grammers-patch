@@ -11,7 +11,7 @@
     },
     "grammers": {
       "localDir": "../grammers",
-      "defaultBranch": "codkit/applied/v0.12.0",
+      "defaultBranch": "master",
       "remotes": {
         "github": "git@github.com:vibevm/grammers.git",
         "gitverse": "git@gitverse.ru:vibevm/grammers.git"

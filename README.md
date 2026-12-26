@@ -36,19 +36,22 @@ codkit save      # extract it into delta/
 codkit verify
 ```
 
-The upstream remote of the fork tree is Codeberg. Consumers use the fork
-through `[patch.crates-io]`, by path for local work or by git revision of
-`codkit/applied/<tag>` on the published mirror.
+The upstream remote of the fork tree is Codeberg. Own code lives only in this
+repository, under `delta/own/`. The fork repository's `master` equals upstream
+`master`; releases reach it only through `codkit publish`, and the working
+branch `codkit/applied/<tag>` is never pushed. Consumers use the fork through
+`[patch.crates-io]`, by path for local work or by the git revision of a
+release.
 
 ## Mirrors
 
 `mirrors.json` lists the GitHub and GitVerse mirrors of both repositories.
 `node scripts/sync-mirrors.mjs --check` checks that they answer;
-`node scripts/sync-mirrors.mjs` pushes the default branches.
+`node scripts/sync-mirrors.mjs` pushes `main` of this repository and the
+upstream `master` of the fork.
 
 ## Licence
 
-`MIT OR Apache-2.0`, the same as grammers, so that any hunk can go upstream
-unchanged. See `LICENSE-MIT` and `LICENSE-APACHE`. The codkit packages under
+`MIT OR Apache-2.0`, the same as grammers. Our changes never go upstream. See `LICENSE-MIT` and `LICENSE-APACHE`. The codkit packages under
 `vibevm/vibepacks/org.vibevm.codkit/` carry their own UPL-1.0 notice,
 `LICENSE-CODKIT.md`.

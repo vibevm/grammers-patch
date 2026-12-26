@@ -30,7 +30,7 @@
   "generatedBranchPrefix": "codkit/applied/",
   "cycleBranchPrefix": "codkit/cycle/",
   "releaseRefPrefix": "grammers/release/",
-  "publishRemoteUrl": null,
+  "publishRemoteUrl": "git@github.com:vibevm/grammers.git",
   "buildWatchFile": null,
   "conventionsExtensionFile": "codkit.conventions.json"
 }
