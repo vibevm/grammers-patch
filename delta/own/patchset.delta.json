@@ -17,6 +17,21 @@
       "roots": [
         "rsa/"
       ]
+    },
+    {
+      "id": "CK-notice-001",
+      "layer": "own",
+      "type": "extend",
+      "category": "own",
+      "owner": "core",
+      "reason": "UPL-1.0 licence notice of the own code",
+      "link": "none",
+      "cause": "none",
+      "pin": "v0.12.0@e61cf8585e1e9969ab81eda9fb4725a1500e2d86",
+      "contractTests": [],
+      "roots": [
+        "LICENSE.md"
+      ]
     }
   ],
   "serviceOverrides": []

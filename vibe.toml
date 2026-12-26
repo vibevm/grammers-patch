@@ -6,8 +6,8 @@ epoch = 1
 process = "vibesdd"
 process_mode = "vibesdd"
 authors = ["Oleg Chirukhin"]
-# Same licence as the upstream grammers crates. Our changes never go upstream.
-license = "MIT OR Apache-2.0"
+# The patch set is ours (UPL-1.0); upstream grammers files keep MIT OR Apache-2.0.
+license = "UPL-1.0"
 format = "normal"
 spec_format = "xml"
 

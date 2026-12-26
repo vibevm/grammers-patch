@@ -1,7 +1,8 @@
 {
   "codkitConventionsExtension": 1,
   "subsystems": [
-    "rsa"
+    "rsa",
+    "notice"
   ],
   "markerComment": {
     ".rs": {
