@@ -1,0 +1,9 @@
+{
+  "codkitOwners": 1,
+  "owners": {
+    "core": {
+      "contact": "Oleg Chirukhin <oleg@vibevm.org>",
+      "scope": "grammers fork maintenance: client RSA keys and other changes Mythos needs, upstream upgrades, and mirrors"
+    }
+  }
+}

@@ -10,16 +10,27 @@
   "typeConfig": {
     "ownRoot": "vibevm-own",
     "commands": {
-      "lint": ["cargo fmt --all -- --check"],
-      "test": { "command": "cargo test --offline -p grammers-crypto -p grammers-mtproto -p grammers-mtsender" }
+      "lint": [
+        "cargo fmt --all -- --check"
+      ],
+      "test": {
+        "command": "cargo test --offline -p grammers-crypto -p grammers-mtproto -p grammers-mtsender"
+      }
     },
-    "cleanupWhitelist": ["target"],
-    "identity": { "manifest": { "path": "grammers-mtproto/Cargo.toml" } }
+    "cleanupWhitelist": [
+      "target"
+    ],
+    "identity": {
+      "manifest": {
+        "path": "grammers-mtproto/Cargo.toml"
+      }
+    }
   },
   "discipline": "minimal-intervention@1",
   "generatedBranchPrefix": "codkit/applied/",
   "cycleBranchPrefix": "codkit/cycle/",
   "releaseRefPrefix": "grammers/release/",
   "publishRemoteUrl": null,
-  "buildWatchFile": null
+  "buildWatchFile": null,
+  "conventionsExtensionFile": null
 }
