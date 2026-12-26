@@ -48,10 +48,14 @@ release.
 `mirrors.json` lists the GitHub and GitVerse mirrors of both repositories.
 `node scripts/sync-mirrors.mjs --check` checks that they answer;
 `node scripts/sync-mirrors.mjs` pushes `main` of this repository and the
-upstream `master` of the fork.
+upstream `master` of the fork. `scripts/sync-upstream.sh` fetches every
+upstream branch and tag and mirrors them into the fork repository, never
+with force.
 
 ## Licence
 
-`MIT OR Apache-2.0`, the same as grammers. Our changes never go upstream. See `LICENSE-MIT` and `LICENSE-APACHE`. The codkit packages under
+The patch set, including the own code, is UPL-1.0; see `LICENSE.md`.
+Upstream grammers files keep their own `MIT OR Apache-2.0` licence. Our
+changes never go upstream. The codkit packages under
 `vibevm/vibepacks/org.vibevm.codkit/` carry their own UPL-1.0 notice,
 `LICENSE-CODKIT.md`.

@@ -4,16 +4,21 @@ Status: accepted by the owner, 2026-12-26.
 
 ## 1. Purpose
 
-vibevm's Telegram client, Mythos, talks MTProto through grammers. We keep our
-own changes to grammers as a codkit patch set here, over a fork tree of the
-upstream, so that:
+vibevm's Telegram client, Mythos, talks MTProto through grammers. We are
+building our own proprietary replacement for Telegram's servers (the
+`vibevm-messenger-backend`), and Mythos must work against it and against
+Telegram alike. Upstream will never take patches for that, and offering them
+would only cause friction. So we keep a permanent parallel fork of grammers,
+and later of other dependencies in the same position:
 
-- each change is a reviewed, marked intervention, never an untracked edit of a
-  vendored copy;
-- we move to a newer grammers release when it suits us, not when upstream
-  ships one.
+- **it lives on its own.** If upstream closes, moves or stops publishing, our
+  fork repository still holds the whole upstream history and our releases;
+- **it keeps tracking upstream.** We pull upstream regularly and re-apply our
+  patch set at a new pin when it suits us, not when upstream ships;
+- **every change is a marked intervention** kept in this patch set, never an
+  untracked edit of a vendored copy.
 
-Our changes never go upstream (owner ruling, 2026-12-26).
+Nothing flows back upstream, ever (owner ruling, 2026-12-26).
 
 ## 2. Locations
 
@@ -42,8 +47,9 @@ The fork tree's `upstream` remote is Codeberg. The GitHub repository
 3. **Minimal intervention.** No reformatting, no deletions of upstream lines,
    no drive-by fixes; codkit's `minimal-intervention@1` discipline holds.
    Upstream files carry only thin marker hooks; the logic is own code.
-4. **Licence.** `MIT OR Apache-2.0`, the licence of grammers itself. No GPL
-   or AGPL code enters the delta.
+4. **Licence.** The patch set, including the own code, is UPL-1.0. Upstream
+   grammers files keep their `MIT OR Apache-2.0` licence, hooks included. No
+   GPL or AGPL code enters the delta.
 5. **Never upstream.** No patch is shaped for upstream, offered upstream or
    sent as a pull request.
 6. **Own code lives only in the patch set**, under `delta/own/`. The fork
@@ -52,6 +58,10 @@ The fork tree's `upstream` remote is Codeberg. The GitHub repository
 7. **The fork repository is upstream.** Its `master` equals upstream
    `master`, with no change to grammers code outside the patch set. Nothing
    but upstream history and `codkit publish` releases is ever pushed there.
+8. **Full upstream mirror.** Every upstream branch and tag is mirrored into
+   the fork repository on GitHub and GitVerse by `scripts/sync-upstream.sh`,
+   never with force: a rejected push means upstream rewrote history, and the
+   owner decides what to keep.
 
 ## 5. Patch inventory
 
