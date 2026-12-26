@@ -10,42 +10,24 @@
 # contract-tests: none
 --- a/grammers-mtsender/src/sender_pool.rs
 +++ b/grammers-mtsender/src/sender_pool.rs
-@@ -30,6 +30,9 @@ use tracing::{debug, info, warn};
+@@ -30,6 +30,10 @@ use tracing::{debug, info, warn};
  use crate::configuration::{ConnectionParams, RetryContext};
  use crate::errors::{InvocationError, ReadError};
  use crate::{Sender, ServerAddr, connect, connect_with_auth};
 +// codkit:begin CK-rsa-004
-+use crate::sender::connect_with_keys;
++#[path = "../../vibevm-own/rsa/mtsender_pool.rs"]
++mod vibevm_rsa;
 +// codkit:end CK-rsa-004
  
  /// How long to wait after warning the user that the updates was dropped.
  const UPDATES_DROPPED_LOG_COOLDOWN: Duration = Duration::from_secs(300);
-@@ -446,6 +449,30 @@ impl SenderPoolRunner {
+@@ -446,6 +450,11 @@ impl SenderPoolRunner {
                  query: tl::functions::help::GetConfig {},
              },
          };
 +        // codkit:begin CK-rsa-004
-+        if let Some(keys) = self.connection_params.server_rsa_keys.as_deref() {
-+            let mut sender = if let Some(auth_key) = dc_option.auth_key {
-+                connect_with_auth(transport(), addr(), auth_key)
-+                    .await
-+                    .map_err(InvocationError::Io)?
-+            } else {
-+                connect_with_keys(transport(), addr(), Some(keys)).await?
-+            };
-+
-+            let enums::Config::Config(remote_config) = match sender.invoke(&init_connection).await {
-+                Ok(config) => config,
-+                Err(InvocationError::Transport(transport::Error::BadStatus { status: 404 })) => {
-+                    sender = connect_with_keys(transport(), addr(), Some(keys)).await?;
-+                    sender.invoke(&init_connection).await?
-+                }
-+                Err(e) => return Err(e),
-+            };
-+
-+            self.update_config(remote_config).await?;
-+
-+            return Ok(sender);
++        if let Some(k) = self.connection_params.server_rsa_keys.as_deref() {
++            return vibevm_rsa::go(self, dc_option, transport, addr, init_connection, k).await;
 +        }
 +        // codkit:end CK-rsa-004
  
