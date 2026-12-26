@@ -49,7 +49,7 @@ The fork tree's `upstream` remote is Codeberg. The GitHub repository
 
 | Id | Crates | What | Why |
 | --- | --- | --- | --- |
-| CK-RSA-001 | `grammers-mtproto`, `grammers-mtsender` | optional server RSA public keys in the connection parameters; `None` keeps the built-in Telegram keys | our messenger backend uses its own key pair (messenger backend DEC-001) |
+| CK-rsa-001 | `grammers-mtproto`, `grammers-mtsender` | optional server RSA public keys in the connection parameters; `None` keeps the built-in Telegram keys | our messenger backend uses its own key pair (messenger backend DEC-001) |
 
 ## 6. Consumers
 
