@@ -1,0 +1,24 @@
+# codkit-patch: 2
+# id: CK-rsa-001
+# type: hook
+# category: follow
+# owner: core
+# reason: Optional server RSA public keys in MTProto auth key generation (messenger backend DEC-001)
+# link: none
+# cause: none
+# pin: v0.12.0@e61cf8585e1e9969ab81eda9fb4725a1500e2d86
+# contract-tests: none
+--- a/grammers-mtproto/src/authentication.rs
++++ b/grammers-mtproto/src/authentication.rs
+@@ -271,6 +271,11 @@ pub fn step2(
+     res
+ }
+ 
++// codkit:begin CK-rsa-001
++#[path = "../../vibevm-own/rsa/mtproto_auth.rs"]
++mod vibevm_rsa;
++pub use vibevm_rsa::{ServerRsaKey, step2_with_keys};
++// codkit:end CK-rsa-001
+ fn do_step2(
+     data: Step1,
+     response: tl::enums::ResPq,

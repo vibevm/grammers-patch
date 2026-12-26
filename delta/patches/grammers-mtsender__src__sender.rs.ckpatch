@@ -1,0 +1,24 @@
+# codkit-patch: 2
+# id: CK-rsa-003
+# type: hook
+# category: follow
+# owner: core
+# reason: connect_with_keys and generate_auth_key_with_keys helpers (messenger backend DEC-001)
+# link: none
+# cause: none
+# pin: v0.12.0@e61cf8585e1e9969ab81eda9fb4725a1500e2d86
+# contract-tests: none
+--- a/grammers-mtsender/src/sender.rs
++++ b/grammers-mtsender/src/sender.rs
+@@ -565,6 +565,11 @@ pub async fn generate_auth_key<T: Transport>(
+         next_ping: Instant::now() + PING_DELAY,
+     })
+ }
++// codkit:begin CK-rsa-003
++#[path = "../../vibevm-own/rsa/mtsender_connect.rs"]
++mod vibevm_rsa;
++pub use vibevm_rsa::{connect_with_keys, generate_auth_key_with_keys};
++// codkit:end CK-rsa-003
+ 
+ /// Helper function to [`Sender::connect`] an encrypted transport with a previous Authorization Key.
+ pub async fn connect_with_auth<T: Transport>(

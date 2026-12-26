@@ -1,0 +1,21 @@
+# codkit-patch: 2
+# id: CK-rsa-005
+# type: extend
+# category: follow
+# owner: core
+# reason: Re-export ServerRsaKey, connect_with_keys, and generate_auth_key_with_keys (messenger backend DEC-001)
+# link: none
+# cause: none
+# pin: v0.12.0@e61cf8585e1e9969ab81eda9fb4725a1500e2d86
+# contract-tests: none
+--- a/grammers-mtsender/src/lib.rs
++++ b/grammers-mtsender/src/lib.rs
+@@ -37,4 +37,8 @@ pub use errors::{InvocationError, ReadError, RpcError};
+ pub use net::ServerAddr;
+ pub use sender::{Sender, connect, connect_with_auth, generate_auth_key};
+ pub use sender_pool::{SenderPool, SenderPoolFatHandle, SenderPoolHandle, SenderPoolRunner};
++// codkit:begin CK-rsa-005
++pub use grammers_mtproto::authentication::ServerRsaKey;
++pub use sender::{connect_with_keys, generate_auth_key_with_keys};
++// codkit:end CK-rsa-005
+ pub use updates_receiver::UpdatesReceiver;
